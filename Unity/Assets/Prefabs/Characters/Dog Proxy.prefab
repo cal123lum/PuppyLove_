@@ -15,6 +15,9 @@ GameObject:
   - component: {fileID: 5425931928604333385}
   - component: {fileID: 4080263826757844665}
   - component: {fileID: 2478529448030751614}
+  - component: {fileID: 622979063121531852}
+  - component: {fileID: 951332128055503365}
+  - component: {fileID: 2412818838800787615}
   m_Layer: 0
   m_Name: Dog Proxy
   m_TagString: Player
@@ -234,6 +237,22 @@ MonoBehaviour:
       m_Calls: []
     m_ActionId: c6a30b44-8729-40b9-be1a-1fd63dc1b97f
     m_ActionName: Player2/New action
+  - m_PersistentCalls:
+      m_Calls:
+      - m_Target: {fileID: 2412818838800787615}
+        m_TargetAssemblyTypeName: Bark, Assembly-CSharp
+        m_MethodName: OnBark
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
+    m_ActionId: 8ad3e98f-ca86-4abf-8bcd-ddec4e273d90
+    m_ActionName: 'Player/Bark[/Keyboard/q,/Keyboard/u]'
   m_NeverAutoSwitchControlSchemes: 1
   m_DefaultControlScheme: 
   m_DefaultActionMap: Player
@@ -276,4 +295,56 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 091cc1d6b3bd9334bba440242bd7582b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  cc: {fileID: 0}
+  player: 0
+  _moveSpeed: 10
+--- !u!114 &622979063121531852
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6853974760206901658}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a146b850e22b2fc4db8970125559ae65, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  zoneLayer: Sound
+  OnActivate:
+    m_PersistentCalls:
+      m_Calls: []
+  zoneCollider: {fileID: 951332128055503365}
+--- !u!135 &951332128055503365
+SphereCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6853974760206901658}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 1
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Radius: 4.225609
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!114 &2412818838800787615
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6853974760206901658}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 608173196ed24d54fb4fc34b4492e8d0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  barkZone: {fileID: 622979063121531852}

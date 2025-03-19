@@ -17,9 +17,15 @@ public class HumanAI : MonoBehaviour
         if (nextState == currentState) return;
         if (nextState == null) return;
         // Debug.Log("transitioning from " + currentState.name +" to " + nextState.name);
-        currentState.OnExitState();
-        nextState.OnEnterState();
+        currentState.OnExitState(this);
+        nextState.OnEnterState(this);
         currentState = nextState;
+    }
+
+    public void TaskComplete(int index)
+    {
+        if (currentState.tasks[index] == null) return;
+        //currentState.tasks[index];
     }
 
     public void OnBark(HumanAI human, AIZone who)

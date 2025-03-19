@@ -1,22 +1,13 @@
 using UnityEngine;
 using Unity.Behavior;
+using System.Collections.Generic;
 public class AITask : ScriptableObject
 {
-    private BlackboardVariable<GameObject> target;
-
-    public void StartTask(HumanAI brain)
+    public virtual void StartTask(HumanAI brain)
     {
-        if (!brain.TryGetComponent<BehaviorGraphAgent>(out var agent)) return;
 
-        agent.Graph = behaviourGraph;
-        behaviourGraph.Start();
     }
 
-    public void UpdateTask(HumanAI brain)
-    {
-        behaviourGraph.BlackboardReference.SetVariableValue<GameObject>("Target", target);
-        behaviourGraph.Tick();
-    }
+    public virtual void UpdateTask(HumanAI brain, int index) {brain.TaskComplete(index);}
     
-    public BehaviorGraph behaviourGraph = new();
 }

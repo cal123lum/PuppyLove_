@@ -1,3 +1,4 @@
+using System;
 using System.Collections.Generic;
 using UnityEngine;
 
@@ -8,8 +9,11 @@ public class AIState : ScriptableObject
 
     public AITransition[] transitions;
 
+    public AITask[] tasks;
+
     public void UpdateState(HumanAI brain)
     {
+        UpdateTasks(brain);
         UpdateTransitions(brain);
     }
 
@@ -24,8 +28,19 @@ public class AIState : ScriptableObject
         }
     }
 
-    public virtual void OnEnterState() {}
-    public virtual void OnExitState() {}
+    private void UpdateTasks(HumanAI brain)
+    {
+        for (int i = 0; i < tasks.Length; i++)
+        {
+            if (tasks[i] == null) continue;
+            tasks[i].UpdateTask(brain, i);
+        }
+    }
+
+    public virtual void OnEnterState(HumanAI brain) {}
+
+    public virtual void OnUpdateState(HumanAI brain) {}
+    public virtual void OnExitState(HumanAI brain) {}
 }
 
 [System.Serializable]

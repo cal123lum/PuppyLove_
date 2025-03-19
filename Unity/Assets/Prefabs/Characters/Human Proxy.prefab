@@ -45,6 +45,7 @@ GameObject:
   - component: {fileID: 7437297322785972953}
   - component: {fileID: 4563164225053744230}
   - component: {fileID: 1404081567800808292}
+  - component: {fileID: 8418637775089379015}
   m_Layer: 0
   m_Name: Human Proxy
   m_TagString: Untagged
@@ -151,7 +152,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8374495920057598171}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: bcf3ec5bf969bc543a8abd563053f071, type: 3}
   m_Name: 
@@ -201,3 +202,40 @@ Rigidbody:
   m_Interpolate: 0
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!114 &8418637775089379015
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8374495920057598171}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f0038c16c34866b4f9e25c9c0dc0f7e6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Graph: {fileID: -6657936899964836709, guid: 2f7eb5f40e781e74fbada3dbf86c24c2, type: 2}
+  m_BlackboardVariableOverridesList:
+  - rid: 8572143816517353712
+  - rid: 8572143835712586411
+  m_IsInitialised: 0
+  m_IsStarted: 0
+  references:
+    version: 2
+    RefIds:
+    - rid: 8572143816517353712
+      type: {class: 'BlackboardVariable`1[[UnityEngine.GameObject, UnityEngine.CoreModule]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 1
+          m_Value1: 0
+        Name: Self
+        m_Value: {fileID: 8374495920057598171}
+    - rid: 8572143835712586411
+      type: {class: 'BlackboardVariable`1[[Unity.Behavior.BehaviorGraph, Unity.Behavior]]', ns: Unity.Behavior, asm: Unity.Behavior}
+      data:
+        GUID:
+          m_Value0: 10549019168842936397
+          m_Value1: 4567174401630781019
+        Name: CurrentTask
+        m_Value: {fileID: -374998466781305525, guid: dc430a124f427e14aa76523654ed69be, type: 2}

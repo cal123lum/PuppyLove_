@@ -1562,6 +1562,10 @@ PrefabInstance:
       propertyPath: m_Enabled
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 4563164225053744230, guid: c156f3b065527a643a2e6d48cf0da72e, type: 3}
+      propertyPath: onBarkState
+      value: 
+      objectReference: {fileID: 11400000, guid: fff01eb39e8e13e44943851019542caf, type: 2}
     - target: {fileID: 7437297322785972953, guid: c156f3b065527a643a2e6d48cf0da72e, type: 3}
       propertyPath: m_IncludeLayers.m_Bits
       value: 4294967295

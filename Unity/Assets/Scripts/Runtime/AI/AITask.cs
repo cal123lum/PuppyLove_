@@ -1,8 +1,8 @@
 using UnityEngine;
-using Unity.Behavior;
 using System.Collections.Generic;
 public class AITask : ScriptableObject
 {
+    public bool waitForPreviousTask = false;
     public virtual void StartTask(HumanAI brain)
     {
 

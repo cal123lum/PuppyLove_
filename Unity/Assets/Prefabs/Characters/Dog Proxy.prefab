@@ -310,9 +310,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   zoneLayer: Sound
-  OnActivate:
-    m_PersistentCalls:
-      m_Calls: []
   zoneCollider: {fileID: 951332128055503365}
 --- !u!135 &951332128055503365
 SphereCollider:
@@ -333,7 +330,7 @@ SphereCollider:
   m_ProvidesContacts: 0
   m_Enabled: 1
   serializedVersion: 3
-  m_Radius: 4.225609
+  m_Radius: 7.53
   m_Center: {x: 0, y: 0, z: 0}
 --- !u!114 &2412818838800787615
 MonoBehaviour:

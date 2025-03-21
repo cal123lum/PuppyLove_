@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Linq;
 using UnityEngine;
 
 [CreateAssetMenu(fileName = "AIState", menuName = "Scriptable Objects/AIState")]
@@ -30,6 +31,7 @@ public class AIState : ScriptableObject
 
     private void UpdateTasks(HumanAI brain)
     {
+        if (tasks == null) return;
         for (int i = 0; i < tasks.Length; i++)
         {
             if (tasks[i] == null) continue;

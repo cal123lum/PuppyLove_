@@ -10,9 +10,11 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 37a401107c957c144a50c3492e56f490, type: 3}
-  m_Name: New Look At State
+  m_Name: HeardBarkState
   m_EditorClassIdentifier: 
   transitions:
-  - decision: {fileID: 11400000, guid: ed5eeea46fd5eca4ca8b6519ec544496, type: 2}
-    successState: {fileID: 11400000}
-    failureState: {fileID: 11400000, guid: b85413e593fcae94abe4e5ea077abc6c, type: 2}
+  - decision: {fileID: 11400000, guid: 9a23645144527cb4e86684938ffa6f89, type: 2}
+    successState: {fileID: 11400000, guid: df5ef25de3956ed4e87249eaabccf7a1, type: 2}
+    failureState: {fileID: 0}
+  tasks:
+  - {fileID: 11400000, guid: 0f8107b8e7151044f89f405fe821fd2d, type: 2}

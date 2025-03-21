@@ -1,5 +1,4 @@
 using UnityEngine;
-using Unity.Behavior;
 using System.Collections.Generic;
 using UnityEngine.AI;
 
@@ -8,7 +7,7 @@ public class LookTowardsTask : AITask
 {
     override public void StartTask(HumanAI brain)
     {
-
+        brain.transform.LookAt(brain.target.transform);
     }
 
     override public void UpdateTask(HumanAI brain, int index)

@@ -77,3 +77,5 @@ Unity/.idea/.idea.Unity/.idea/projectSettingsUpdater.xml
 /Unity/CodeCoverage
 
 Unity/.vscode/
+
+Unity/ProjectSettings/Packages/com.unity.probuilder/Settings.json

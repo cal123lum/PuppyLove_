@@ -1,6 +1,5 @@
 # Unity Project Template
 
-<img width="600" src="./Unity/Assets/Documentation/Images/BestPractices.png" alt="Best Practices">
 
 <BR>
 
@@ -61,19 +60,6 @@ This template contains the following:
 | [Unit Testing](https://docs.unity3d.com/Packages/com.unity.test-framework@latest)                | Automated tests to verify code stability.                 |
 | [Unit Testing: Code Coverage](https://docs.unity3d.com/Packages/com.unity.test-framework.codecoverage@latest) | Measure code tested during unit testing.                  |
 
-### More Templates
-
-If you want these template basics **plus** additional features, check out the following:
-
-| Repository                                                                                         | Template Basics | AR  | VR  | Multiplayer | WebGPU | DOTS |
-|---------------------------------------------------------------------------------------------------|-----------------|-----|-----|-------------|--------|------|
-| [unity-project-template](https://github.com/SamuelAsherRivello/unity-project-template)             | ✅              | ❌  | ❌  | ❌          | ❌     | ❌   |
-| [unity-project-template-ar](https://github.com/SamuelAsherRivello/unity-project-template-ar)       | ✅              | ✅  | ❌  | ❌          | ❌     | ❌   |
-| [unity-project-template-vr](https://github.com/SamuelAsherRivello/unity-project-template-vr)       | ✅              | ❌  | ✅  | ❌          | ❌     | ❌   |
-| [unity-project-template-coherence-multiplayer](https://github.com/SamuelAsherRivello/unity-project-template-coherence-multiplayer) | ✅              | ❌  | ❌  | ✅          | ❌     | ❌   |
-| [unity-multiplayer-ngo-2d-playground](https://github.com/SamuelAsherRivello/unity-multiplayer-ngo-2d-playground) | ✅              | ❌  | ❌  | ✅          | ❌     | ❌   |
-| [unity-project-template-webgpu](https://github.com/SamuelAsherRivello/unity-project-template-webgpu) | ✅              | ❌  | ❌  | ❌          | ✅     | ❌   |
-| [rmc-dots-examples](https://github.com/SamuelAsherRivello/rmc-dots-examples)                       | ✅              | ❌  | ❌  | ❌          | ❌     | ✅   |
 
 
 
@@ -115,8 +101,6 @@ This project is a living template. It showcases the best practices and coding st
 
 ### Project Structure
 
-Employing an organized project structure is beneficial to your project and your team.
-
 See the <a href="./Unity/Assets/">Unity/Assets/</a> folder for more info.
 
 Scope Includes:
@@ -124,38 +108,12 @@ Scope Includes:
 * Folder Naming
 * File Naming
 
-Benefits:
-
-* Consistency — The project structure has consistency in presentation regardless of team location, spoken language, or individual programmers.
-* Maintenance — Consistent project structure will aid readability. Readability helps new and existing programmers revisit the code base for fixes and improvements.
-* Communication — Developers more implicitly understand each other in written and verbal communication.
-
 ### Coding Standards
 
 Coding standards define a programming style. 
 
 See the <a href="./Unity/Assets/Scripts/Runtime/RMC/Templates">Unity/.../Templates/</a> folder for more info.
 
-Employing organized coding standards is beneficial to your project and your team.
-
-Scope Includes:
-
-* Naming Conventions
-* File Naming and Organization
-* Formatting and Indentation
-* Comments and Documentation
-* Classes, Functions and Interfaces
-* Testing
-
-Benefits:
-
-* Code Integration
-* Team Member Integration
-* Maintenance
-* Uniform Problem Solving
-* Minimizes Communication
-* Minimizes Performance Pitfalls
-* Saves Money Due to Less Man Hours 
 
 <BR>
 <BR>
@@ -184,13 +142,6 @@ Here are more articles from Samuel Asher Rivello.
 - Samuel Asher Rivello
 - Over 25 years XP with game development (2025)
 - Over 10 years XP with Unity (2025)
-
-**Contact**
-
-- Twitter - <a href="https://twitter.com/srivello/">@srivello</a>
-- Git - <a href="https://github.com/SamuelAsherRivello/">Github.com/SamuelAsherRivello</a>
-- Resume & Portfolio - <a href="http://www.SamuelAsherRivello.com">SamuelAsherRivello.com</a>
-- LinkedIn - <a href="https://Linkedin.com/in/SamuelAsherRivello">Linkedin.com/in/SamuelAsherRivello</a> <--- Say Hello! :)
 
 **License**
 

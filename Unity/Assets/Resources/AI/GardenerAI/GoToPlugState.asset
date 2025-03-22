@@ -14,7 +14,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   transitions:
   - decision: {fileID: 11400000, guid: 77fc43520c35a294f8db97d964931b11, type: 2}
-    successState: {fileID: 0}
+    successState: {fileID: 11400000, guid: c2ed5b8e4f9ae0b40a7b7acdcf578ec5, type: 2}
     failureState: {fileID: 0}
   tasks:
+  - {fileID: 11400000, guid: a5bf3d52544445f41a9661197cd67203, type: 2}
+  - {fileID: 11400000, guid: 326cd438603a3ae49aecd04e22f2419f, type: 2}
   - {fileID: 11400000, guid: 64e6e72b3bbaacb4cbaf1561d79587f1, type: 2}

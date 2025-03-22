@@ -4,6 +4,7 @@ using UnityEngine.Events;
 public class HumanAI : MonoBehaviour
 {
     public Transform eyes;
+    public Transform hand;
 
     public GameObject target;
 
@@ -19,9 +20,8 @@ public class HumanAI : MonoBehaviour
         if (nextState == null) 
             return; // empty -> do nothing
         // Debug.Log("transitioning from " + currentState.name +" to " + nextState.name);
-        currentState.OnExitState(this);
-        nextState.OnEnterState(this);
-        foreach (AITask t in nextState.tasks) t.StartTask(this);
+        currentState.ExitState(this);
+        nextState.StartState(this);
         currentState = nextState;
     }
 
@@ -45,5 +45,6 @@ public class HumanAI : MonoBehaviour
 
     void Start()
     {
+        currentState.StartState(this);
     }
 }

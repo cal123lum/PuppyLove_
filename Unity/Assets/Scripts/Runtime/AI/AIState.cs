@@ -12,6 +12,27 @@ public class AIState : ScriptableObject
 
     public AITask[] tasks;
 
+    public void StartState(HumanAI brain)
+    {
+        foreach (AITask t in tasks)
+        {
+            t.StartTask(brain);
+        }
+        foreach (AITransition t in transitions)
+        {
+            t.decision.InitDecision(brain);
+        }
+        OnEnterState(brain);
+    }
+    public void ExitState(HumanAI brain)
+    {
+        foreach (AITransition t in transitions)
+        {
+            t.decision.FinishDecision(brain);
+        }
+        OnExitState(brain);
+    }
+
     public void UpdateState(HumanAI brain)
     {
         UpdateTasks(brain);

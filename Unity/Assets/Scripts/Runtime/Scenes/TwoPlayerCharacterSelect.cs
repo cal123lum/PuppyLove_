@@ -106,7 +106,7 @@ public class TwoPlayerCharacterSelect : MonoBehaviour
     private void HandleArrowInput()
     {
         //arrow player: if unassigned LeftArrow assigns left if available
-        if (Input.GetKeyDown(KeyCode.LeftArrow))
+        if (Input.GetKeyDown(KeyCode.J))
         {
             if (arrowPosition == 0)
             {
@@ -125,7 +125,7 @@ public class TwoPlayerCharacterSelect : MonoBehaviour
             UpdateAllUI();
         }
         //if unassigned RightArrow assigns right if available
-        if (Input.GetKeyDown(KeyCode.RightArrow))
+        if (Input.GetKeyDown(KeyCode.L))
         {
             if (arrowPosition == 0)
             {
@@ -144,7 +144,7 @@ public class TwoPlayerCharacterSelect : MonoBehaviour
             UpdateAllUI();
         }
         //confirm with Enter if Arrow player is assigned and not yet confirmed
-        if (!arrowConfirmed && arrowPosition != 0 && Input.GetKeyDown(KeyCode.Return))
+        if (!arrowConfirmed && arrowPosition != 0 && Input.GetKeyDown(KeyCode.O))
         {
             arrowConfirmed = true;
             UpdateAllUI();
@@ -185,7 +185,7 @@ public class TwoPlayerCharacterSelect : MonoBehaviour
             }
             else if (arrowPosition == 1)
             {
-                leftConfirmText.text = arrowConfirmed ? "confirmed" : "Confirm (Enter)";
+                leftConfirmText.text = arrowConfirmed ? "confirmed" : "Confirm (O)";
                 leftConfirmText.color = arrowConfirmed ? Color.green : Color.white;
             }
         }
@@ -205,7 +205,7 @@ public class TwoPlayerCharacterSelect : MonoBehaviour
             }
             else if (arrowPosition == 2)
             {
-                rightConfirmText.text = arrowConfirmed ? "confirmed" : "Confirm (Enter)";
+                rightConfirmText.text = arrowConfirmed ? "confirmed" : "Confirm (O)";
                 rightConfirmText.color = arrowConfirmed ? Color.green : Color.white;
             }
         }

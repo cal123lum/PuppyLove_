@@ -3,12 +3,14 @@ using UnityEngine.SceneManagement;
 
 public class LevelSelectManager : MonoBehaviour
 {
+    
     public void SelectLevel(string levelSceneName)
     {
-        //save the selected level name so it can be used later.
+        //save the selected level name 
         PlayerPrefs.SetString("SelectedLevel", levelSceneName);
+        Debug.Log("Selected level: " + levelSceneName);
         
-        //load the Character Selection scene.
         SceneManager.LoadScene("Character_Select");
     }
 }
+

@@ -11,8 +11,8 @@ public class Bite : MonoBehaviour
     public Transform carryLocation; // this is empty gameobject as a child of player, object will be carried on this position
     GameObject currentItem = null;
 
-    GameObject pickupableObject;
-    GameObject interactableObject;
+    Pickupable pickupableObject;
+    Interactable interactableObject;
 
     void Start()
     {
@@ -24,40 +24,40 @@ public class Bite : MonoBehaviour
         if (!ctx.performed) return;
         if (currentItem!=null && currentItem.transform.parent == carryLocation)
         {
-            // remove as child
             currentItem.transform.parent = null;
             currentItem.GetComponent<Rigidbody>().isKinematic = false;
 
-            //set position near player
-            // currentItem.position = transform.GetComponent<SpriteRenderer>().bounds.max;
 
-            // release reference
             currentItem = null;
         } else if (pickupableObject != null) {
-            //GameObject tapObject = pickupableObject.transform.parent.gameObject;
-            currentItem = pickupableObject;
+            currentItem = pickupableObject.gameObject;
             currentItem.GetComponent<Rigidbody>().isKinematic = true;
 
-            // move it to carrying point
-            // make it as a child of player, so it moves along with player
-            currentItem.transform.SetParent(carryLocation, false);
+            pickupableObject.Pickup(carryLocation.gameObject);
+            pickupableObject.OnPickUp.AddListener(OnCurrentItemPickedUp);
             currentItem.transform.localPosition = Vector3.zero;
-            // GetComponent<PlayerController>().sendHoseUnplugged(currentItem, tapObject);
         } else if (interactableObject != null) {
             interactableObject.GetComponent<Interactable>().OnInteract.Invoke(gameObject);
         }
     }
     void OnTriggerEnter(Collider other)
     {
-        if (other.GetComponent<Pickupable>() && currentItem == null)
+        if (other.TryGetComponent<Pickupable>(out Pickupable pickupable) && currentItem == null)
         {
             // take reference to that collided object
-            pickupableObject = other.gameObject;
+            pickupableObject = pickupable;
         }
-        if (other.GetComponent<Interactable>())
+        if (other.TryGetComponent<Interactable>(out Interactable interactable))
         {
-            interactableObject = other.gameObject;
+            interactableObject = interactable;
         }
+    }
+
+    public void OnCurrentItemPickedUp(GameObject who, Pickupable what)
+    {
+        if (who == carryLocation.gameObject) return;
+        currentItem = null;
+        what.OnPickUp.RemoveListener(OnCurrentItemPickedUp);
     }
 
     void OnTriggerExit(Collider other)

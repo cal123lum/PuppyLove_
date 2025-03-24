@@ -18,9 +18,9 @@ public class Pickupable : MonoBehaviour
         pickupCollider.isTrigger = true;
     }
 
-    // Update is called once per frame
-    void Update()
+    public void Pickup(GameObject other)
     {
-        
+        transform.parent = other.transform;
+        OnPickUp.Invoke(other, this);
     }
 }

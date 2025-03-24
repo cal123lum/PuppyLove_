@@ -10,7 +10,7 @@ public class AIState : ScriptableObject
 
     public AITransition[] transitions;
 
-    public AITask[] tasks;
+    public AITask[] tasks = new AITask[0];
 
     public bool loopTasks;
 

@@ -8,6 +8,7 @@ public class FollowWaypointsTask : AITask
     Waypoint next;
     override public void StartTask(HumanAI brain)
     {
+        if (brain.target == null) return;
         if (brain.target.TryGetComponent<Waypoint>(out Waypoint waypoint))
         {
             next = waypoint.nextWaypoint;

@@ -3404,11 +3404,19 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4563164225053744230, guid: c156f3b065527a643a2e6d48cf0da72e, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4563164225053744230, guid: c156f3b065527a643a2e6d48cf0da72e, type: 3}
       propertyPath: onBarkState
       value: 
       objectReference: {fileID: 11400000, guid: 1fdaf6e12822a33468678b5b4c7ee0eb, type: 2}
     - target: {fileID: 4563164225053744230, guid: c156f3b065527a643a2e6d48cf0da72e, type: 3}
       propertyPath: currentState
+      value: 
+      objectReference: {fileID: 11400000, guid: df5ef25de3956ed4e87249eaabccf7a1, type: 2}
+    - target: {fileID: 4563164225053744230, guid: c156f3b065527a643a2e6d48cf0da72e, type: 3}
+      propertyPath: defaultState
       value: 
       objectReference: {fileID: 11400000, guid: df5ef25de3956ed4e87249eaabccf7a1, type: 2}
     - target: {fileID: 6248594751950063752, guid: c156f3b065527a643a2e6d48cf0da72e, type: 3}
@@ -6208,7 +6216,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   OnPickUp:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 1981422098}
+        m_TargetAssemblyTypeName: Hose, RMC.MyProject.Runtime
+        m_MethodName: OnUnPlug
+        m_Mode: 0
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!54 &1981422095
 Rigidbody:
   m_ObjectHideFlags: 0

@@ -21,6 +21,7 @@ public class AIZone : MonoBehaviour
     {
         foreach (HumanAI human in humansInZone)
         {
+            Debug.Log(gameObject.name + " barked at " + human.name);
             human.OnZoneActivate.Invoke(human, this);
         }
     }

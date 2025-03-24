@@ -19,5 +19,11 @@ public class ChaseTargetTask : AITask
         var agent = brain.GetComponent<NavMeshAgent>();
         if (agent == null) return;
         agent.SetDestination(lastKnownPosition);
+        agent.isStopped = false;
+        float dist=agent.remainingDistance;
+        if (dist!=Mathf.Infinity && agent.pathStatus==NavMeshPathStatus.PathComplete && agent.remainingDistance==0)
+        {
+            brain.MarkTaskAsDone(index);
+        }
     }
 }

@@ -13,4 +13,4 @@ MonoBehaviour:
   m_Name: HoseProximityDecision
   m_EditorClassIdentifier: 
   decisionInterval: 0
-  detectionRadius: 0.5
+  detectionRadius: 5

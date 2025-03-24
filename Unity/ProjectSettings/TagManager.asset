@@ -3,17 +3,27 @@
 --- !u!78 &1
 TagManager:
   serializedVersion: 3
-  tags: []
+  tags:
+  - Plug
+  - Tap
+  - TaskPosition
+  - Bush1
+  - Bush2
+  - Bush3
+  - Bush4
+  - DoorPosition
+  - Piss
+  - Waypoint
   layers:
   - Default
   - TransparentFX
   - Ignore Raycast
-  - 
+  - Player
   - Water
   - UI
   - Obstacle
   - Sound
-  - 
+  - Pickupable
   - 
   - 
   - 

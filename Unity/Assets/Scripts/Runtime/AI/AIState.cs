@@ -10,7 +10,52 @@ public class AIState : ScriptableObject
 
     public AITransition[] transitions;
 
-    public AITask[] tasks;
+    public AITask[] tasks = new AITask[0];
+
+    public bool loopTasks;
+
+    public void StartState(HumanAI brain)
+    {
+        StartTasks(brain);
+        foreach (AITransition t in transitions)
+        {
+            if (t.decision == null)
+            {
+                Debug.LogWarning("empty decision in " + name);
+                brain.enabled = false;
+                continue;
+            }
+            t.decision.InitDecision(brain);
+        }
+        OnEnterState(brain);
+    }
+
+    public void StartTasks(HumanAI brain)
+    {
+        for (int i = 0; i < tasks.Length; i++)
+        {
+            AITask t = tasks[i];
+            if (t == null)
+            {
+                Debug.LogWarning("null task in " + name + " at index " + i);
+                continue;
+            }
+            if (!t.waitForPreviousTask)
+            {
+                t.StartTask(brain);
+                brain.tasksStarted[i] = true;
+            }
+        }
+    }
+
+    public void ExitState(HumanAI brain)
+    {
+        foreach (AITransition t in transitions)
+        {
+            t.decision.FinishDecision(brain);
+        }
+        OnExitState(brain);
+    }
 
     public void UpdateState(HumanAI brain)
     {
@@ -35,8 +80,12 @@ public class AIState : ScriptableObject
         for (int i = 0; i < tasks.Length; i++)
         {
             if (tasks[i] == null) continue;
-            tasks[i].UpdateTask(brain, i);
+            if (!brain.TaskDone(i) && brain.tasksStarted[i])
+            {
+                tasks[i].UpdateTask(brain, i);
+            }
         }
+
     }
 
     public virtual void OnEnterState(HumanAI brain) {}

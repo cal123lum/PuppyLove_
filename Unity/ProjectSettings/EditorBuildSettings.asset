@@ -8,6 +8,24 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/Scene01_Intro.unity
     guid: 72f7cde6697d6214e927b487784a8bea
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: 7f9897146f71643c998b62454c31270d
+  - enabled: 1
+    path: Assets/Scenes/Level_Select.unity
+    guid: 0ea7184e98b8448fa93c9cbb703f3cc0
+  - enabled: 1
+    path: Assets/Scenes/Scene1_Hose.unity
+    guid: 64788586d7dc74b8c909d5a402dfd985
+  - enabled: 1
+    path: Assets/Scenes/Scene3_Vet.unity
+    guid: f158749df433f452da43ed6e3c19fa2f
+  - enabled: 1
+    path: Assets/Scenes/Scene2_Backyard.unity
+    guid: 45af1016a5574409daabfc2fb5f0ea8e
+  - enabled: 1
+    path: Assets/Scenes/Character_Select.unity
+    guid: 55b9f02a6269f425fa7c9ecfdae72b9a
   m_configObjects:
     com.unity.dt.app-ui: {fileID: 11400000, guid: 99f9c9493070a9d4c979a8fec7c5a8d3, type: 2}
     com.unity.input.settings: {fileID: 11400000, guid: 626cd5d230aa59744af76f3e89f131fb, type: 2}

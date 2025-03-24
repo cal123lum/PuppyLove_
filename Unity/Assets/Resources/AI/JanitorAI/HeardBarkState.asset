@@ -13,11 +13,13 @@ MonoBehaviour:
   m_Name: HeardBarkState
   m_EditorClassIdentifier: 
   transitions:
-  - decision: {fileID: 0}
+  - decision: {fileID: 11400000, guid: 6ebe9cd979f802a438b0b89ba95d903e, type: 2}
     successState: {fileID: 11400000, guid: 4574dcdef05541d4e8e7a4797d41c49c, type: 2}
     failureState: {fileID: 0}
   - decision: {fileID: 11400000, guid: 9a23645144527cb4e86684938ffa6f89, type: 2}
     successState: {fileID: 11400000, guid: 42d4028d8ecc5c74b8c8dd8da4266996, type: 2}
     failureState: {fileID: 0}
   tasks:
-  - {fileID: 11400000, guid: 0f8107b8e7151044f89f405fe821fd2d, type: 2}
+  - {fileID: 11400000, guid: a7327f969a8d9e44fb412969575b2710, type: 2}
+  - {fileID: 11400000, guid: d8e658ff0d577404da8159d8ecaeee90, type: 2}
+  loopTasks: 0

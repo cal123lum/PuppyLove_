@@ -12,6 +12,8 @@ TagManager:
   - Bush3
   - Bush4
   - DoorPosition
+  - Piss
+  - Waypoint
   layers:
   - Default
   - TransparentFX

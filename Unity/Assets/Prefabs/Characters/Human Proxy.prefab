@@ -225,7 +225,7 @@ MonoBehaviour:
   eyes: {fileID: 2454596214205638664}
   hand: {fileID: 2366308704185438483}
   target: {fileID: 0}
-  defaultState: {fileID: 0}
+  defaultState: {fileID: 11400000, guid: 42d4028d8ecc5c74b8c8dd8da4266996, type: 2}
   onBarkState: {fileID: 0}
   OnZoneActivate:
     m_PersistentCalls:

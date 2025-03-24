@@ -12,6 +12,7 @@ public class Bite : MonoBehaviour
     GameObject currentItem = null;
 
     GameObject pickupableObject;
+    GameObject interactableObject;
 
     void Start()
     {
@@ -42,6 +43,8 @@ public class Bite : MonoBehaviour
             currentItem.transform.SetParent(carryLocation, false);
             currentItem.transform.localPosition = Vector3.zero;
             // GetComponent<PlayerController>().sendHoseUnplugged(currentItem, tapObject);
+        } else if (interactableObject != null) {
+            interactableObject.GetComponent<Interactable>().OnInteract.Invoke(gameObject);
         }
     }
     void OnTriggerEnter(Collider other)
@@ -51,6 +54,10 @@ public class Bite : MonoBehaviour
             // take reference to that collided object
             pickupableObject = other.gameObject;
         }
+        if (other.GetComponent<Interactable>())
+        {
+            interactableObject = other.gameObject;
+        }
     }
 
     void OnTriggerExit(Collider other)
@@ -59,6 +66,10 @@ public class Bite : MonoBehaviour
         {
             // take reference to that collided object
             pickupableObject = null;
+        }
+        if (other.GetComponent<Interactable>())
+        {
+            interactableObject = null;
         }
     }
 }

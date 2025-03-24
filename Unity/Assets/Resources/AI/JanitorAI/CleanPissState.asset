@@ -13,7 +13,11 @@ MonoBehaviour:
   m_Name: CleanPissState
   m_EditorClassIdentifier: 
   transitions:
-  - decision: {fileID: 0}
+  - decision: {fileID: 11400000, guid: 014ecf65e7dcb574d902150d5e2ddcaa, type: 2}
     successState: {fileID: 11400000, guid: 42d4028d8ecc5c74b8c8dd8da4266996, type: 2}
     failureState: {fileID: 0}
-  tasks: []
+  tasks:
+  - {fileID: 11400000, guid: 131dc5827d1c87b4a88b078144313ebe, type: 2}
+  - {fileID: 11400000, guid: e923fc28047ef4540bcb0bff1ebe5ab3, type: 2}
+  - {fileID: 11400000, guid: 180ac49a0eb2c9e4ab07a1aa6daa6121, type: 2}
+  loopTasks: 0

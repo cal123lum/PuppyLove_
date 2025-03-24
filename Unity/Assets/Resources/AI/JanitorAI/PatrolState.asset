@@ -13,7 +13,10 @@ MonoBehaviour:
   m_Name: PatrolState
   m_EditorClassIdentifier: 
   transitions:
-  - decision: {fileID: 0}
+  - decision: {fileID: 11400000, guid: 6ebe9cd979f802a438b0b89ba95d903e, type: 2}
     successState: {fileID: 11400000, guid: 4574dcdef05541d4e8e7a4797d41c49c, type: 2}
     failureState: {fileID: 0}
-  tasks: []
+  tasks:
+  - {fileID: 11400000, guid: 8d155dfebeda1d941ba32a5b50f13bd5, type: 2}
+  - {fileID: 11400000, guid: aa2e51801df1b4f4c9196b2e9ee0e77d, type: 2}
+  loopTasks: 0

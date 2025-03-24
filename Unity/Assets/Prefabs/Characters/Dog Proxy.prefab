@@ -50,6 +50,7 @@ GameObject:
   - component: {fileID: 951332128055503365}
   - component: {fileID: 2412818838800787615}
   - component: {fileID: 3927133622802822238}
+  - component: {fileID: 7198472030810454505}
   m_Layer: 0
   m_Name: Dog Proxy
   m_TagString: Player
@@ -407,3 +408,17 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   carryLocation: {fileID: 7280066939625115739}
+--- !u!114 &7198472030810454505
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6853974760206901658}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d98270abfba0e154dbde52e84c5b13c7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  pissPrefab: {fileID: 8338817617958719029, guid: 09dd9ed0fa6fe1649bf4279c9a291497, type: 3}
+  pissQueueTime: 3

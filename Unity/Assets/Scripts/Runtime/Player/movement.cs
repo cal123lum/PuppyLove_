@@ -9,6 +9,8 @@ using UnityEngine.InputSystem;
     [SerializeField] private float _moveSpeed = 10;
     private Vector2 _currentMove;
 
+    private CharacterController cc;
+
     public void OnMove(InputAction.CallbackContext context)
     {
       // This returns Vector2.zero when context.canceled
@@ -23,6 +25,11 @@ using UnityEngine.InputSystem;
         } else {
             GetComponent<PlayerInput>().SwitchCurrentControlScheme("Keyboard&Mouse", Keyboard.current);
         }
+
+        if (!TryGetComponent<CharacterController>(out cc))
+        {
+          Debug.LogError("missing character controller on " + name);
+        }
     }
 
     private void Update()
@@ -31,7 +38,8 @@ using UnityEngine.InputSystem;
           _currentMove.x * Vector3.right +
           _currentMove.y * Vector3.forward
         );
+      
       Vector3 moveThisFrame = Time.deltaTime * moveVelocity;
-      transform.position += moveThisFrame;
+      cc.Move(moveThisFrame);
     }
   }

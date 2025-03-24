@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b8722238e7da4ce4ea06b2e098501bf3, type: 3}
+  m_Name: PickupDogState
+  m_EditorClassIdentifier: 
+  transitions:
+  - decision: {fileID: 11400000, guid: 35b5c44376a03184eb63fb3ecd9971eb, type: 2}
+    successState: {fileID: 11400000, guid: 0447b438cc2bb6348bab072c61f82ed6, type: 2}
+    failureState: {fileID: 0}
+  tasks:
+  - {fileID: 11400000, guid: c88f7861cec9f8740883f75b8bba51b3, type: 2}
+  - {fileID: 11400000, guid: c9f5117617f710b4c97d362f70e11195, type: 2}
+  - {fileID: 11400000, guid: 8758557a5f923d24cba0c7960f682087, type: 2}
+  - {fileID: 11400000, guid: 1b32c3853652f354fa93281642e8e20b, type: 2}
+  loopTasks: 0

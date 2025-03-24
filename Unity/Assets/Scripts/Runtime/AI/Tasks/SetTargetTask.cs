@@ -11,13 +11,7 @@ public class SetTargetTask : AITask
     public Component component;
     override public void StartTask(HumanAI brain)
     {
-        switch (targetType) {
-            case TargetType.ClosestWithTag:
-                closestWithTag(brain);
-                break;
-            case TargetType.ClosestWithComponent:
-                break;
-        }
+        
     }
 
 
@@ -37,14 +31,21 @@ public class SetTargetTask : AITask
         }
 
         if (closest == null) Debug.LogWarning("couldn't find any objects with tag " + tag);
-        else Debug.Log("found target " + closest.name);
+        // else Debug.Log("found target " + closest.name);
 
         brain.target = closest == null ? brain.target : closest;
     }
 
     override public void UpdateTask(HumanAI brain, int index)
     {
-
+        switch (targetType) {
+            case TargetType.ClosestWithTag:
+                closestWithTag(brain);
+                break;
+            case TargetType.ClosestWithComponent:
+                break;
+        }
+        brain.MarkTaskAsDone(index);
     }
 }
 

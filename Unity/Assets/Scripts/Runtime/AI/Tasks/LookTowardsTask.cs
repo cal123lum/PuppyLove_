@@ -8,7 +8,7 @@ public class LookTowardsTask : AITask
     override public void StartTask(HumanAI brain)
     {
         if (brain.target == null) return;
-        Debug.Log("looking towards " + brain.target.name);
+        // Debug.Log("looking towards " + brain.target.name);
         brain.transform.LookAt(brain.target.transform);
     }
 
@@ -16,5 +16,6 @@ public class LookTowardsTask : AITask
     {
         if (brain.target == null) return;
         brain.transform.LookAt(brain.target.transform);
+        brain.MarkTaskAsDone(index);
     }
 }

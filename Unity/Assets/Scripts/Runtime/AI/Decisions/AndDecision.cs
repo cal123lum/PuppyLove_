@@ -12,7 +12,7 @@ public class AndDecision : AIDecision
         foreach (AIDecision d in decisions)
         {
             bool result = d.MakeDecision(brain);
-            if (!result) return true;
+            if (!result) return false;
         }
         return true;
     }

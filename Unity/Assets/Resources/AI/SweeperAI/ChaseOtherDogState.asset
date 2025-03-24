@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b8722238e7da4ce4ea06b2e098501bf3, type: 3}
+  m_Name: ChaseOtherDogState
+  m_EditorClassIdentifier: 
+  transitions:
+  - decision: {fileID: 11400000, guid: e000eeb855b4a2849bdc22451161e65d, type: 2}
+    successState: {fileID: 11400000, guid: bf9d501ed6c5078498250242c1f211ed, type: 2}
+    failureState: {fileID: 0}
+  tasks:
+  - {fileID: 11400000, guid: b34327c2254ea224db1f20695fec1618, type: 2}

@@ -7,6 +7,11 @@ TagManager:
   - Plug
   - Tap
   - TaskPosition
+  - Bush1
+  - Bush2
+  - Bush3
+  - Bush4
+  - DoorPosition
   layers:
   - Default
   - TransparentFX

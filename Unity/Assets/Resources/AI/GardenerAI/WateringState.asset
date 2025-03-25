@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 98e145b3fc80b784eaa82ebcfddb4127, type: 3}
+  m_Name: WateringState
+  m_EditorClassIdentifier: 
+  transitions:
+  - decision: {fileID: 11400000, guid: 5d3bb3df199656147bd6d0849b53564e, type: 2}
+    successState: {fileID: 11400000, guid: 9e1769bb0fe9ef94b9c718270140f24d, type: 2}
+    failureState: {fileID: 0}
+  tasks:
+  - {fileID: 11400000, guid: b3103276d22904f438a8ad68815255a3, type: 2}
+  - {fileID: 11400000, guid: affd89c92d2ecfe4b8e51f72e77bb366, type: 2}

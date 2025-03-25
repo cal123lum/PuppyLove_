@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b8722238e7da4ce4ea06b2e098501bf3, type: 3}
+  m_Name: GoToPlugState
+  m_EditorClassIdentifier: 
+  transitions:
+  - decision: {fileID: 11400000, guid: 77fc43520c35a294f8db97d964931b11, type: 2}
+    successState: {fileID: 11400000, guid: c2ed5b8e4f9ae0b40a7b7acdcf578ec5, type: 2}
+    failureState: {fileID: 0}
+  tasks:
+  - {fileID: 11400000, guid: a5bf3d52544445f41a9661197cd67203, type: 2}
+  - {fileID: 11400000, guid: 326cd438603a3ae49aecd04e22f2419f, type: 2}
+  - {fileID: 11400000, guid: 64e6e72b3bbaacb4cbaf1561d79587f1, type: 2}

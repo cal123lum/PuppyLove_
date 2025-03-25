@@ -18,6 +18,7 @@ MonoBehaviour:
     failureState: {fileID: 0}
   tasks:
   - {fileID: 11400000, guid: 131dc5827d1c87b4a88b078144313ebe, type: 2}
+  - {fileID: 11400000, guid: 3e8468f59209e7d4688c433bb56a91fc, type: 2}
   - {fileID: 11400000, guid: e923fc28047ef4540bcb0bff1ebe5ab3, type: 2}
   - {fileID: 11400000, guid: 180ac49a0eb2c9e4ab07a1aa6daa6121, type: 2}
   loopTasks: 0

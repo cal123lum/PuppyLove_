@@ -203,6 +203,22 @@ PrefabInstance:
       propertyPath: m_Layer
       value: 3
       objectReference: {fileID: 0}
+    - target: {fileID: 7280066939625115739, guid: eb460e312a7c3fc4fb3550c524581366, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.3260002
+      objectReference: {fileID: 0}
+    - target: {fileID: 7280066939625115739, guid: eb460e312a7c3fc4fb3550c524581366, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 1.4969997
+      objectReference: {fileID: 0}
+    - target: {fileID: 7280066939625115739, guid: eb460e312a7c3fc4fb3550c524581366, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.000000374507
+      objectReference: {fileID: 0}
+    - target: {fileID: 7280066939625115739, guid: eb460e312a7c3fc4fb3550c524581366, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -3419,6 +3435,10 @@ PrefabInstance:
       propertyPath: defaultState
       value: 
       objectReference: {fileID: 11400000, guid: df5ef25de3956ed4e87249eaabccf7a1, type: 2}
+    - target: {fileID: 5498244344790347507, guid: c156f3b065527a643a2e6d48cf0da72e, type: 3}
+      propertyPath: cameraToFollow
+      value: 
+      objectReference: {fileID: 947297129}
     - target: {fileID: 6248594751950063752, guid: c156f3b065527a643a2e6d48cf0da72e, type: 3}
       propertyPath: m_Speed
       value: 7.71
@@ -5172,6 +5192,22 @@ PrefabInstance:
     - target: {fileID: 6853974760206901658, guid: eb460e312a7c3fc4fb3550c524581366, type: 3}
       propertyPath: m_Name
       value: Dog Proxy (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7280066939625115739, guid: eb460e312a7c3fc4fb3550c524581366, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.4259312
+      objectReference: {fileID: 0}
+    - target: {fileID: 7280066939625115739, guid: eb460e312a7c3fc4fb3550c524581366, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 1.069864
+      objectReference: {fileID: 0}
+    - target: {fileID: 7280066939625115739, guid: eb460e312a7c3fc4fb3550c524581366, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.000000374507
+      objectReference: {fileID: 0}
+    - target: {fileID: 7280066939625115739, guid: eb460e312a7c3fc4fb3550c524581366, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []

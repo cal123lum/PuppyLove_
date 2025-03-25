@@ -1553,25 +1553,9 @@ PrefabInstance:
       propertyPath: defaultState
       value: 
       objectReference: {fileID: 11400000, guid: b85413e593fcae94abe4e5ea077abc6c, type: 2}
-    - target: {fileID: 4622983029219318076, guid: c156f3b065527a643a2e6d48cf0da72e, type: 3}
-      propertyPath: m_Data.m_Tip
-      value: 
-      objectReference: {fileID: 961607711}
-    - target: {fileID: 4622983029219318076, guid: c156f3b065527a643a2e6d48cf0da72e, type: 3}
-      propertyPath: m_Data.m_Root
-      value: 
-      objectReference: {fileID: 1688903544}
-    - target: {fileID: 7093190216928361721, guid: c156f3b065527a643a2e6d48cf0da72e, type: 3}
-      propertyPath: m_Enabled
-      value: 0
-      objectReference: {fileID: 0}
     - target: {fileID: 8374495920057598171, guid: c156f3b065527a643a2e6d48cf0da72e, type: 3}
       propertyPath: m_Name
       value: Girl
-      objectReference: {fileID: 0}
-    - target: {fileID: 8394552188689948545, guid: c156f3b065527a643a2e6d48cf0da72e, type: 3}
-      propertyPath: m_Enabled
-      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1684,11 +1668,6 @@ MonoBehaviour:
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 87c45da491cc24ea797b0fb0b6f12b4a, type: 3}
   m_PrefabInstance: {fileID: 2446359}
-  m_PrefabAsset: {fileID: 0}
---- !u!4 &961607711 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 4956415822846105554, guid: c156f3b065527a643a2e6d48cf0da72e, type: 3}
-  m_PrefabInstance: {fileID: 846534435}
   m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1020033083
 PrefabInstance:
@@ -2810,11 +2789,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1649820614}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
---- !u!4 &1688903544 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 8820430581281050000, guid: c156f3b065527a643a2e6d48cf0da72e, type: 3}
-  m_PrefabInstance: {fileID: 846534435}
-  m_PrefabAsset: {fileID: 0}
 --- !u!4 &1715954676 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: b3f69c408c6d2470289478a621d96a21, type: 3}

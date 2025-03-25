@@ -20,11 +20,11 @@ using UnityEngine.InputSystem;
       // is true, so no need to handle these separately.
       Vector2 capturedInput = _currentMove;
       _currentMove = context.ReadValue<Vector2>();
-      smoothedInput = Vector2.Lerp(capturedInput, _currentMove, Time.deltaTime * 5);
+      //smoothedInput = Vector2.Lerp(capturedInput, _currentMove, Time.deltaTime * 5);
     }
 
-    Vector2 smoothedInput = Vector2.zero;
-    Vector2 velocity = Vector2.zero;
+    // Vector2 smoothedInput = Vector2.zero;
+    // Vector2 velocity = Vector2.zero;
     private Vector3 moveThisFrame;
     private float deltaAngle = 0;
 
@@ -51,11 +51,19 @@ using UnityEngine.InputSystem;
       
       moveThisFrame = Time.deltaTime * moveVelocity;
       
-      cc.Move(moveThisFrame);
+      cc.Move(moveThisFrame + Vector3.down * 9.88f * Time.deltaTime);
       if (!TryGetComponent<Animator>(out Animator anim)) return;
       anim.SetFloat("velX", (transform.worldToLocalMatrix * cc.velocity).x);
       anim.SetFloat("velY", (transform.worldToLocalMatrix * cc.velocity).z);
      
+    }
+
+    void OnControllerColliderHit(ControllerColliderHit hit)
+    {
+      if (hit.gameObject.TryGetComponent(out Rigidbody rb))
+      {
+        rb.AddForce(cc.velocity);
+      }
     }
 
     void LateUpdate()

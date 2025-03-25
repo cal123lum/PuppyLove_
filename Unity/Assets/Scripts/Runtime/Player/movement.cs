@@ -18,11 +18,15 @@ using UnityEngine.InputSystem;
     {
       // This returns Vector2.zero when context.canceled
       // is true, so no need to handle these separately.
+      Vector2 capturedInput = _currentMove;
       _currentMove = context.ReadValue<Vector2>();
+      smoothedInput = Vector2.Lerp(capturedInput, _currentMove, Time.deltaTime * 5);
     }
 
-    Vector2 smoothDeltaPosition = Vector2.zero;
+    Vector2 smoothedInput = Vector2.zero;
     Vector2 velocity = Vector2.zero;
+    private Vector3 moveThisFrame;
+    private float deltaAngle = 0;
 
     private void Start()
     {
@@ -45,13 +49,17 @@ using UnityEngine.InputSystem;
           _currentMove.y * Vector3.forward
         );
       
-      Vector3 moveThisFrame = Time.deltaTime * moveVelocity;
+      moveThisFrame = Time.deltaTime * moveVelocity;
       
       cc.Move(moveThisFrame);
       if (!TryGetComponent<Animator>(out Animator anim)) return;
       anim.SetFloat("velX", (transform.worldToLocalMatrix * cc.velocity).x);
       anim.SetFloat("velY", (transform.worldToLocalMatrix * cc.velocity).z);
-      
+     
+    }
+
+    void LateUpdate()
+    {
       if (Mathf.Approximately(moveThisFrame.magnitude, 0))
       {
         return;
@@ -67,13 +75,17 @@ using UnityEngine.InputSystem;
 
       transform.rotation = resultRot;
       if (spineTurnBones.Length == 0) return;
-      float deltaAngle = Vector2.Angle(currentDir, targetDir) / spineTurnBones.Length;
-
+      float newdeltaAngle = Vector2.Angle(resultDir, targetDir) / spineTurnBones.Length;
+      newdeltaAngle = Vector3.Dot(transform.right, moveThisFrame) > 0 ? newdeltaAngle : -newdeltaAngle;
+      newdeltaAngle = Mathf.Clamp(newdeltaAngle, -90, 90);
+      deltaAngle = Mathf.Lerp(deltaAngle, newdeltaAngle, Time.deltaTime * 10 );
+ 
+      Debug.DrawRay(transform.position, transform.right.normalized * 5, Color.red);
+      Debug.DrawRay(transform.position, moveThisFrame.normalized * 5, Color.green);
       for (int i = 0; i < spineTurnBones.Length; i++)
       {
-          Quaternion segmentcurrot = spineTurnBones[i].rotation;
-          Quaternion segmentresultrot = Quaternion.Slerp(Quaternion.identity, resultRot, i/spineTurnBones.Length);
-          spineTurnBones[i].rotation = segmentresultrot;
+          Transform segment = spineTurnBones[i];
+          segment.Rotate(Vector3.back, deltaAngle * i/spineTurnBones.Length, Space.Self);
       }
     }
   }

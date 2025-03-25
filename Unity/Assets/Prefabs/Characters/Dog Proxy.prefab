@@ -52,7 +52,6 @@ GameObject:
   - component: {fileID: 3927133622802822238}
   - component: {fileID: 7198472030810454505}
   - component: {fileID: 4720418522720726624}
-  - component: {fileID: 7663335211289851484}
   m_Layer: 0
   m_Name: Dog Proxy
   m_TagString: Player
@@ -351,6 +350,7 @@ MonoBehaviour:
   player: 0
   _moveSpeed: 10
   spineTurnBones:
+  - {fileID: 3609296352360520242}
   - {fileID: 3011538540738357477}
   - {fileID: 5047838894110657417}
   - {fileID: 7361597219704099782}
@@ -452,18 +452,6 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
---- !u!114 &7663335211289851484
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6853974760206901658}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 13f548fc262dbcd4cbc4741468fe86b8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1001 &3848846032389384095
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -549,6 +537,11 @@ Transform:
 --- !u!4 &3011538540738357477 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2063487882582429562, guid: 1597f59a500570b4aa6705443c4d9b65, type: 3}
+  m_PrefabInstance: {fileID: 3848846032389384095}
+  m_PrefabAsset: {fileID: 0}
+--- !u!4 &3609296352360520242 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 540171353046810029, guid: 1597f59a500570b4aa6705443c4d9b65, type: 3}
   m_PrefabInstance: {fileID: 3848846032389384095}
   m_PrefabAsset: {fileID: 0}
 --- !u!4 &3666880549135368308 stripped

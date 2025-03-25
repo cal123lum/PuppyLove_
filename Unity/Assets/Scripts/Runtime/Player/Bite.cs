@@ -14,9 +14,11 @@ public class Bite : MonoBehaviour
     Pickupable pickupableObject;
     Interactable interactableObject;
 
+    Animator anim;
+
     void Start()
     {
-
+        anim = GetComponent<Animator>();
     }
 
     public void OnBite(InputAction.CallbackContext ctx)
@@ -27,17 +29,18 @@ public class Bite : MonoBehaviour
             currentItem.transform.parent = null;
             currentItem.GetComponent<Rigidbody>().isKinematic = false;
 
-
             currentItem = null;
         } else if (pickupableObject != null) {
             currentItem = pickupableObject.gameObject;
             currentItem.GetComponent<Rigidbody>().isKinematic = true;
 
             pickupableObject.Pickup(carryLocation.gameObject);
+            anim.SetTrigger("biteTrigger");
             pickupableObject.OnPickUp.AddListener(OnCurrentItemPickedUp);
             currentItem.transform.localPosition = Vector3.zero;
         } else if (interactableObject != null) {
             interactableObject.GetComponent<Interactable>().OnInteract.Invoke(gameObject);
+            anim.SetTrigger("biteTrigger");
         }
     }
     void OnTriggerEnter(Collider other)

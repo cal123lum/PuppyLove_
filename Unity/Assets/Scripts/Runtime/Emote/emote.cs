@@ -1,10 +1,6 @@
-using System.Collections;
-using System.Collections.Generic;
-using System.Threading;
+
 using DG.Tweening;
-using Mono.Cecil;
 using UnityEngine;
-using UnityEngine.Rendering;
 
 public class Emote : MonoBehaviour
 {

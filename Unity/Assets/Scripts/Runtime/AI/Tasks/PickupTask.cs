@@ -17,6 +17,10 @@ public class PickupTask : AITask
                 ForcePickup(brain);
                 break;
         }
+        if (brain.TryGetComponent(out Animator animator))
+        {
+            animator.SetTrigger("pickupTrigger");
+        }
     }
 
     void ForcePickup(HumanAI brain)

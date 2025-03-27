@@ -2256,6 +2256,17 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: c879fb95e1dbf480b8ea2a6344455bad, type: 3}
+--- !u!114 &183125644 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8296538893984502929, guid: c156f3b065527a643a2e6d48cf0da72e, type: 3}
+  m_PrefabInstance: {fileID: 1909875997}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 11c3fa31fca812d4fa1d473e627ded39, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &185929765
 GameObject:
   m_ObjectHideFlags: 0
@@ -11161,6 +11172,10 @@ PrefabInstance:
       propertyPath: defaultState
       value: 
       objectReference: {fileID: 11400000, guid: b85413e593fcae94abe4e5ea077abc6c, type: 2}
+    - target: {fileID: 4563164225053744230, guid: c156f3b065527a643a2e6d48cf0da72e, type: 3}
+      propertyPath: OnZoneActivate.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 1787245380}
     - target: {fileID: 4598369636533111210, guid: c156f3b065527a643a2e6d48cf0da72e, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
@@ -11173,6 +11188,10 @@ PrefabInstance:
       propertyPath: m_Data.m_Root
       value: 
       objectReference: {fileID: 1688903544}
+    - target: {fileID: 5190760241682649168, guid: c156f3b065527a643a2e6d48cf0da72e, type: 3}
+      propertyPath: cameraToFollow
+      value: 
+      objectReference: {fileID: 1385824306}
     - target: {fileID: 5498244344790347507, guid: c156f3b065527a643a2e6d48cf0da72e, type: 3}
       propertyPath: cameraToFollow
       value: 
@@ -21611,6 +21630,17 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1776921911}
   m_Mesh: {fileID: 10208, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!114 &1787245380 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8296538893984502929, guid: c156f3b065527a643a2e6d48cf0da72e, type: 3}
+  m_PrefabInstance: {fileID: 846534435}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 11c3fa31fca812d4fa1d473e627ded39, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1001 &1806222585
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -23378,6 +23408,14 @@ PrefabInstance:
       propertyPath: defaultState
       value: 
       objectReference: {fileID: 11400000, guid: b0a8ab22c904e8245b24956f4b01518f, type: 2}
+    - target: {fileID: 4563164225053744230, guid: c156f3b065527a643a2e6d48cf0da72e, type: 3}
+      propertyPath: OnZoneActivate.m_PersistentCalls.m_Calls.Array.data[1].m_Target
+      value: 
+      objectReference: {fileID: 183125644}
+    - target: {fileID: 5190760241682649168, guid: c156f3b065527a643a2e6d48cf0da72e, type: 3}
+      propertyPath: cameraToFollow
+      value: 
+      objectReference: {fileID: 1385824306}
     - target: {fileID: 5632952607970849109, guid: c156f3b065527a643a2e6d48cf0da72e, type: 3}
       propertyPath: m_Radius
       value: 20.02

@@ -11173,6 +11173,10 @@ PrefabInstance:
       propertyPath: m_Data.m_Root
       value: 
       objectReference: {fileID: 1688903544}
+    - target: {fileID: 5498244344790347507, guid: c156f3b065527a643a2e6d48cf0da72e, type: 3}
+      propertyPath: cameraToFollow
+      value: 
+      objectReference: {fileID: 1385824306}
     - target: {fileID: 7093190216928361721, guid: c156f3b065527a643a2e6d48cf0da72e, type: 3}
       propertyPath: m_Enabled
       value: 0

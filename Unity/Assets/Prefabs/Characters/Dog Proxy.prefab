@@ -26,7 +26,7 @@ Transform:
   m_GameObject: {fileID: 106021910373886129}
   serializedVersion: 2
   m_LocalRotation: {x: -0.000000374507, y: -0, z: 0, w: 1}
-  m_LocalPosition: {x: -0.00000047683716, y: 0.32599998, z: 1.4970007}
+  m_LocalPosition: {x: 0, y: 0.3260001, z: 1.4970007}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -376,7 +376,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   player: 0
-  _moveSpeed: 10
+  _moveSpeed: 4
   spineTurnBones:
   - {fileID: 3609296352360520242}
   - {fileID: 3011538540738357477}
@@ -458,6 +458,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   pissPrefab: {fileID: 8338817617958719029, guid: 09dd9ed0fa6fe1649bf4279c9a291497, type: 3}
   pissQueueTime: 3
+  floorLayer:
+    serializedVersion: 2
+    m_Bits: 0
 --- !u!95 &4720418522720726624
 Animator:
   serializedVersion: 7

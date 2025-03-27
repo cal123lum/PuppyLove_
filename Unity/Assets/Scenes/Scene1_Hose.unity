@@ -6994,6 +6994,10 @@ PrefabInstance:
       propertyPath: defaultState
       value: 
       objectReference: {fileID: 11400000, guid: df5ef25de3956ed4e87249eaabccf7a1, type: 2}
+    - target: {fileID: 5190760241682649168, guid: c156f3b065527a643a2e6d48cf0da72e, type: 3}
+      propertyPath: cameraToFollow
+      value: 
+      objectReference: {fileID: 947297129}
     - target: {fileID: 6109167976676501442, guid: c156f3b065527a643a2e6d48cf0da72e, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.008331843
@@ -7029,6 +7033,10 @@ PrefabInstance:
     - target: {fileID: 6248594751950063752, guid: c156f3b065527a643a2e6d48cf0da72e, type: 3}
       propertyPath: m_StoppingDistance
       value: 0.1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6426081033110253593, guid: c156f3b065527a643a2e6d48cf0da72e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 4.36
       objectReference: {fileID: 0}
     - target: {fileID: 8374495920057598171, guid: c156f3b065527a643a2e6d48cf0da72e, type: 3}
       propertyPath: m_Name

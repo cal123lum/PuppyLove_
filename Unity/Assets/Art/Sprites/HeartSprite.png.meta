@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: 761eb79d485a1254bb69cc692545b323
+guid: 50d683baee71d5949b0dd0861b0a4875
 TextureImporter:
   internalIDToNameTable:
   - first:
@@ -46,7 +46,7 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 1
+  spriteMode: 2
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 0
@@ -169,14 +169,12 @@ TextureImporter:
       - {x: 128, y: 128}
     bones: []
     spriteID: 5e97eb03825dee720800000000000000
-    internalID: 1537655665
+    internalID: 0
     vertices: []
     indices: 
     edges: []
     weights: []
-    secondaryTextures:
-    - texture: {fileID: 2800000, guid: 10ecea3bd09e8ba4ead9addf1080bb66, type: 3}
-      name: heart
+    secondaryTextures: []
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:

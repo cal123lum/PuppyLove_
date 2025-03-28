@@ -3222,14 +3222,6 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4563164225053744230, guid: c156f3b065527a643a2e6d48cf0da72e, type: 3}
-      propertyPath: onBarkState
-      value: 
-      objectReference: {fileID: 11400000, guid: c91e2e2086fc1b44bbab9598bd00c896, type: 2}
-    - target: {fileID: 4563164225053744230, guid: c156f3b065527a643a2e6d48cf0da72e, type: 3}
-      propertyPath: defaultState
-      value: 
-      objectReference: {fileID: 11400000, guid: 42d4028d8ecc5c74b8c8dd8da4266996, type: 2}
-    - target: {fileID: 4563164225053744230, guid: c156f3b065527a643a2e6d48cf0da72e, type: 3}
       propertyPath: OnZoneActivate.m_PersistentCalls.m_Calls.Array.data[1].m_Target
       value: 
       objectReference: {fileID: 1326746649}

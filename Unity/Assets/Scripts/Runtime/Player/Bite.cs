@@ -31,6 +31,12 @@ public class Bite : MonoBehaviour
 
             currentItem = null;
         } else if (pickupableObject != null) {
+            if (Vector3.Distance(pickupableObject.transform.position, transform.position) >= pickupableObject.pickupCollider.radius)
+            {
+                pickupableObject = null;
+                Debug.Log("too far");
+                return;
+            }
             currentItem = pickupableObject.gameObject;
             currentItem.GetComponent<Rigidbody>().isKinematic = true;
 

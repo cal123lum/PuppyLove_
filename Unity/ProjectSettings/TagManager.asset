@@ -15,6 +15,7 @@ TagManager:
   - Piss
   - Waypoint
   - heartui
+  - Water
   layers:
   - Default
   - TransparentFX

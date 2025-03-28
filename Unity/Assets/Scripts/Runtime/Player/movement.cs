@@ -14,6 +14,8 @@ using UnityEngine.InputSystem;
 
     public Transform[] spineTurnBones = new Transform[0];
 
+    public Transform fearSource;
+
     public void OnMove(InputAction.CallbackContext context)
     {
       // This returns Vector2.zero when context.canceled
@@ -44,6 +46,16 @@ using UnityEngine.InputSystem;
 
     private void Update()
     {
+      if (fearSource != null)
+      {
+        Vector3 fearDir = transform.position - fearSource.position;
+        _currentMove = new Vector2(fearDir.x, fearDir.z);
+        if (fearDir.magnitude >= 10) {
+          fearSource = null;
+        }
+      }
+
+
       Vector3 moveVelocity = _moveSpeed * (
           _currentMove.x * Vector3.right +
           _currentMove.y * Vector3.forward
@@ -63,6 +75,14 @@ using UnityEngine.InputSystem;
       if (hit.gameObject.TryGetComponent(out Rigidbody rb))
       {
         rb.AddForce(cc.velocity);
+      }
+    }
+    void OnTriggerEnter(Collider other)
+    {
+        
+      if (other.gameObject.CompareTag("Water")) {
+        fearSource = other.transform;
+        Debug.Log(name + " feared by " + other.gameObject.name);
       }
     }
 

@@ -717,6 +717,7 @@ MonoBehaviour:
   - {fileID: 5047838894110657417}
   - {fileID: 7361597219704099782}
   - {fileID: 39625129150553390}
+  fearSource: {fileID: 0}
 --- !u!114 &622979063121531852
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -744,7 +745,7 @@ SphereCollider:
     m_Bits: 128
   m_ExcludeLayers:
     serializedVersion: 2
-    m_Bits: 256
+    m_Bits: 272
   m_LayerOverridePriority: 0
   m_IsTrigger: 1
   m_ProvidesContacts: 0

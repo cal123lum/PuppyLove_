@@ -6,7 +6,7 @@ using UnityEngine.Events;
 [RequireComponent(typeof(Rigidbody))]
 public class Pickupable : MonoBehaviour
 {
-    SphereCollider pickupCollider;
+    public SphereCollider pickupCollider;
 
     [SerializeField]
     public UnityEvent<GameObject, Pickupable> OnPickUp;

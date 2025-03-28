@@ -21,7 +21,7 @@ public class LookTowardsTask : AITask
         targetDir.Normalize();
         Quaternion targetrot = Quaternion.LookRotation(targetDir);
         brain.transform.rotation = Quaternion.Slerp(brain.transform.rotation, targetrot, lookRotationSpeed * Time.deltaTime);
-        if (Mathf.Approximately(Quaternion.Angle(brain.transform.rotation, targetrot),0))
+        if (1 - Mathf.Abs(Quaternion.Dot(targetrot, brain.transform.rotation)) < 0.001f)
         {
             brain.MarkTaskAsDone(index);
         }

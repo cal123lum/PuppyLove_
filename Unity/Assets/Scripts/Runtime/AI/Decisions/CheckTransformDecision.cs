@@ -36,6 +36,7 @@ public class CheckTransformDecision : AIDecision
 public enum ComparisonType {
     NotNull,
     HasTag,
+    
 }
 
 public enum TransformDetail {

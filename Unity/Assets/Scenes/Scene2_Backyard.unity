@@ -17898,6 +17898,10 @@ PrefabInstance:
       propertyPath: player2
       value: 
       objectReference: {fileID: 2106717142}
+    - target: {fileID: 1775556771681160952, guid: 2029d3a57c532184b946b8922caa54d7, type: 3}
+      propertyPath: nextscene
+      value: Scene3_Vet
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

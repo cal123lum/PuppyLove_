@@ -10,7 +10,7 @@ public class MainMenuNavigation : MonoBehaviour
 
     public void LoadNewGame()
     {
-        SceneManager.LoadScene("Scene01_Intro");
+        SceneManager.LoadScene("Scene1_Hose");
     }
 
     public void Exit()

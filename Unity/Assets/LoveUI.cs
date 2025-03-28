@@ -2,6 +2,7 @@ using System;
 using DG.Tweening;
 using UnityEditor.SearchService;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 public class LoveUI : MonoBehaviour
@@ -19,6 +20,8 @@ public class LoveUI : MonoBehaviour
     private float _progress_right = 0;
 
     private float alpha = 0;
+
+    public string nextscene = "MainMenu";
 
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -65,6 +68,11 @@ public class LoveUI : MonoBehaviour
         
         Vector3 worldPos = player1.position + player2.position /2;
         transform.position = Camera.main.WorldToScreenPoint(worldPos);
+
+        if (_progress_left + _progress_right >= 197)
+        {
+            SceneManager.LoadScene(nextscene);
+        }
         // transform.rotation = Quaternion.LookRotation(Camera.main.transform.position - transform.position);
     }
 }

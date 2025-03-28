@@ -1,6 +1,12 @@
 
 # Puppy Love
 
+## Getting the files
+
+Please download the project via the releases
+tab, the `submission` tag indicates the commit we submit to
+the assignment. All further commits are for our own interest.
+
 ## Controls
 
 We didn't have time to make a tutorial, so here are the controls:

@@ -1,7 +1,9 @@
 using System;
+using System.Collections.Generic;
 using DG.Tweening;
 using UnityEditor.SearchService;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.UI;
 
 public class LoveUI : MonoBehaviour
@@ -20,10 +22,20 @@ public class LoveUI : MonoBehaviour
 
     private float alpha = 0;
 
-
+    private List<String> levelSet;
+    private static int currentLevel_idx = 0;
+    
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
+        
+        levelSet = new List<String>();
+        levelSet.Add("Scene1_Hose");
+        levelSet.Add("Scene2_Backyard");
+        levelSet.Add("Scene3_VetRedo");
+        
+        currentLevel_idx = levelSet.IndexOf(SceneManager.GetActiveScene().name);
+        
         image = GetComponent<Image>();
         if (player1 == null || player2 == null)
         {
@@ -45,7 +57,7 @@ public class LoveUI : MonoBehaviour
             rightshouldFill = value;
         }
     }
-
+    
     // Update is called once per frame
     void Update()
     {
@@ -63,6 +75,22 @@ public class LoveUI : MonoBehaviour
         image.material.SetFloat("_progress_left", _progress_left);
         image.material.SetFloat("_progress_right", _progress_right);
         
+        if (_progress_left >= 100 && _progress_right >= 100) {
+            // win condition 
+            if (currentLevel_idx < 3)
+            {
+                // ensure bounds of level set
+                currentLevel_idx++;
+            }
+            
+            string nextSceneName = levelSet[currentLevel_idx];
+
+            Debug.Log("Loading next level" + nextSceneName);
+            
+            SceneManager.LoadScene(nextSceneName);
+            
+        }
+
         Vector3 worldPos = player1.position + player2.position /2;
         transform.position = Camera.main.WorldToScreenPoint(worldPos);
         // transform.rotation = Quaternion.LookRotation(Camera.main.transform.position - transform.position);

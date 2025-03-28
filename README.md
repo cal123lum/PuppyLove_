@@ -9,8 +9,8 @@ We didn't have time to make a tutorial, so here are the controls:
 - Q to bark with orange dog
 - E to bite with orange dog
 - IJKL moves blue dog
-- U to bark with orange dog
-- O to bite with orange dog
+- U to bark with blue dog
+- O to bite with blue dog
 
 Run the MainMenu scene to get started (you can search for it in assets).
 

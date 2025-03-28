@@ -1,6 +1,19 @@
 
 # Puppy Love
 
+## Controls
+
+We didn't have time to make a tutorial, so here are the controls:
+
+- WASD moves orange dog
+- Q to bark with orange dog
+- E to bite with orange dog
+- IJKL moves blue dog
+- U to bark with orange dog
+- O to bite with orange dog
+
+Run the MainMenu scene to get started (you can search for it in assets).
+
 ## Self Implemented
 
 - AI system, simplified version of unity pluggable AI.
@@ -20,6 +33,9 @@ Audio files found in Assets/Art/Audio contain all audio files used in the projec
 - Samuel Asher Rivello
 - Over 25 years XP with game development (2025)
 - Over 10 years XP with Unity (2025)
+
+
+
 
 **License**
 

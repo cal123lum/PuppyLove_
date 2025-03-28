@@ -14,6 +14,8 @@ public class HumanAI : MonoBehaviour
     public AIState defaultState;
     public AIState onBarkState;
 
+    public GameObject water;
+
     // invoked when a zone enclosing the human is activated
     public UnityEvent<HumanAI, AIZone> OnZoneActivate;
 
